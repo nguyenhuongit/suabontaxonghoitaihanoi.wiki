@@ -22,7 +22,7 @@ Với phụ nữ sau sinh, không thể phủ nhận xông hơi có những đi�
 
 Bên cạnh đó các chị em cần lưu ý những gói thuốc dùng để xông hơi ở các sapa thường không có nhãn mác, không có tên thành phần thuốc thì không có cơ sở về độ tin cậy, cũng như chất lượng sản phẩm. Nên nếu chúng ta không tự tiện xông hơi cho "vùng kín" khi chưa có sự tư vấn của bác sĩ có chuyên môn.
 
-https://4.bp.blogspot.com/-T0Vn0NdKNL0/VaW99VlSAaI/AAAAAAAAAIg/FKB1nKKdSAU/s400/tiem-an-khi-xong-hoi-vung-kin.jpg
+![](https://4.bp.blogspot.com/-T0Vn0NdKNL0/VaW99VlSAaI/AAAAAAAAAIg/FKB1nKKdSAU/s400/tiem-an-khi-xong-hoi-vung-kin.jpg)
 
 Hiện nay, nhiều chị em phụ nữ sau thường rỉ tai nhau về những phương pháp xông hơi "vùng kín" bằng các loại thảo dược vừa sạch lại vừa làm đẹp… Ảnh minh họa
 
